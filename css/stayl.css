@@ -1,0 +1,137 @@
+body{
+    background-color: rgb(237, 247, 247);
+}
+
+/* **********************************start navbar******************************* */
+.bagron{
+    background-color: rgba(0, 0, 0, 0.8);
+}
+/* ***************************************end navbar********************************* */
+ /* **********************************start header************************************************* */
+header{
+    background-image: linear-gradient(rgba(0 ,0 ,0 ,0.5) , rgba(0 ,0 ,0 ,0.7)) , url(../img/hero-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.header-contat{
+    text-align: center;
+}
+.header-h1{
+    font-size: 70px;
+
+}
+/* *************************end header********************************************* */
+/* *********************start About ************************************************** */
+.container-about{
+    margin-top: 100px;
+}
+
+
+.lists li span{
+    font-weight: bold;
+    color: black;
+    font-size: 20px;
+
+
+}
+.lists li{
+    color: rgba(0 ,0 ,0 ,0.5);
+    list-style-type: none;
+    margin-bottom: 20px;
+}
+.contant{
+    margin-top: 30px;
+}
+/* *********************end About ************************************************** */
+/* **************************start Services********************************* */
+
+
+
+.Services-box-icon{
+    background-color: white;
+    width: 150px;
+    height: 150px;
+    border:10px solid rgb(57, 101, 247) ;
+    border-radius: 50%;
+}
+i{
+    text-align: center;
+    width: 100%;
+    font-size: 50px;
+    margin-top: 35px;
+
+
+}
+.Services-boxd:hover .Services-box-icon{
+    background-color: rgb(23, 156, 233);
+    border:10px solid rgb(194, 223, 247) ;
+}
+.lain{
+    width: 40px;
+}
+/* ****************end Services******************************** */
+/* *********************start nan******************************** */
+.nan{
+    background-image: linear-gradient(rgba(8, 8, 216, 0.5) , rgba(80, 9, 243, 0.7)) , url(../img/counters-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    /* height: 400px ; */
+}
+.nan-itam{
+    width: 80%;
+    margin: auto;
+    padding-top: 100px;
+}
+.nan-box-icon{
+    
+    width: 100px;
+    height: 100px;
+    border:10px solid rgb(156, 237, 248) ;
+    border-radius: 50%;
+}
+i{
+    text-align: center;
+    width: 100%;
+    font-size: 50px;
+    margin-top: 20px;
+}
+/* **************************end nan***************************** */
+/* **************************start Portfolio***************************** */
+.Portfolio-img{
+    transition: all 1s;
+}
+.Portfolio-img:hover {
+    transform: scale(1.3);
+}
+/* **************************end Portfolio***************************** */
+
+.Carousel{
+    background-image: linear-gradient(rgba(8, 8, 216, 0.5) , rgba(80, 9, 243, 0.7)) , url(../img/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    /* height: 100vh; */
+}
+.carousel-item figure{
+    width: 100px;
+}
+#carouselExampleIndicators .carousel-indicators button{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+.card-footer img{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.ttt{
+    width: 70px;
+    height: 20px;
+    top: 210px;
+    left: 130px;
+}
+
+
